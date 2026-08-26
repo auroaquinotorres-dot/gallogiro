@@ -39,8 +39,8 @@ jobs:
       - name: Compilar mod
         run: |
           cd "$PROJECT_DIR"
-          chmod +x gradlew./gradlew build --no-daemon
-      - name: Guardar JAR
+          gradle build --scan
+      - name: Guardar JAr
         uses: actions/upload-artifact@v4
         with:
           name: GalloGiro-JAR
